@@ -1,0 +1,131 @@
+.dashboard {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #0a0f1c, #020617);
+  padding: 20px;
+  color: white;
+  position: relative;
+  overflow-x: hidden;
+}
+
+/* 🔥 BACKGROUND ANIMATION */
+.bg-layer {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+}
+
+.bg-card {
+  position: absolute;
+  width: 70px;
+  height: 90px;
+  border-radius: 10px;
+  opacity: 0.08;
+  animation: float 12s linear infinite;
+}
+
+.bg-card:nth-child(odd) {
+  background: linear-gradient(135deg,#ff004c,#ff0000);
+}
+.bg-card:nth-child(even) {
+  background: linear-gradient(135deg,#00f2ff,#0066ff);
+}
+
+@keyframes float {
+  from { transform: translateY(100vh); }
+  to { transform: translateY(-120vh); }
+}
+
+/* 🔥 LOGOUT FIX */
+.logout-btn {
+  position: fixed;
+  top: 20px;
+  right: 20px;
+  z-index: 999;
+  background: linear-gradient(90deg,#ff004c,#ff0000);
+  border: none;
+  padding: 10px 15px;
+  border-radius: 8px;
+  color: white;
+  cursor: pointer;
+}
+
+/* 🔥 FORM */
+.add-book {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.add-book input {
+  padding: 10px;
+  border-radius: 6px;
+  border: none;
+}
+
+.add-book button {
+  background: linear-gradient(90deg,#00f2ff,#ff00c8);
+  border: none;
+  padding: 10px;
+  border-radius: 6px;
+  color: white;
+  cursor: pointer;
+}
+
+/* 🔥 GRID */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+}
+
+/* 🔥 CARD */
+.card {
+  background: rgba(255,255,255,0.08);
+  backdrop-filter: blur(10px);
+  padding: 15px;
+  border-radius: 12px;
+  text-align: center;
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 0 15px rgba(0,255,255,0.4);
+}
+
+/* 🔥 BUTTON */
+.card button {
+  margin-top: 10px;
+  padding: 8px;
+  width: 100%;
+  border: none;
+  border-radius: 6px;
+  background: linear-gradient(90deg,#00f2ff,#0066ff);
+  color: white;
+  cursor: pointer;
+}
+
+/* 🔥 CHATBOT */
+.chatbot {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  z-index: 999;
+}
+
+.chat-btn {
+  background: linear-gradient(135deg,#00f2ff,#0066ff);
+  padding: 15px;
+  border-radius: 50%;
+  cursor: pointer;
+  color: white;
+  font-size: 20px;
+}
+
+.chat-window {
+  background: rgba(0,0,0,0.85);
+  padding: 10px;
+  margin-top: 10px;
+  border-radius: 10px;
+  width: 200px;
+}
